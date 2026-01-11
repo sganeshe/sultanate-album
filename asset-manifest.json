@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/sultanate-album/static/css/main.7b4e7590.css",
+    "main.js": "/sultanate-album/static/js/main.32953ccc.js",
+    "static/media/merch-tee.jpg": "/sultanate-album/static/media/merch-tee.4e246f392a0ce28395c0.jpg",
+    "static/media/secret.mp3": "/sultanate-album/static/media/secret.8e0a898168db4cb645ef.mp3",
+    "static/media/tracklist.jpg": "/sultanate-album/static/media/tracklist.4e912f6c38af8eb80a67.jpg",
+    "static/media/stamp-poster.jpg": "/sultanate-album/static/media/stamp-poster.12fb087905eeb787c0dd.jpg",
+    "static/media/hero-meeting.jpg": "/sultanate-album/static/media/hero-meeting.2500026b7c5813d10cfc.jpg",
+    "static/media/phone-cover.jpg": "/sultanate-album/static/media/phone-cover.5223cc4e15fbf1ec7b14.jpg",
+    "index.html": "/sultanate-album/index.html",
+    "main.7b4e7590.css.map": "/sultanate-album/static/css/main.7b4e7590.css.map",
+    "main.32953ccc.js.map": "/sultanate-album/static/js/main.32953ccc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7b4e7590.css",
+    "static/js/main.32953ccc.js"
+  ]
+}
